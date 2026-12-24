@@ -1,8 +1,11 @@
 {
   // This file is not used in compilation. It is here just for a nice editor experience.
+  // TypeScript 7 removed `baseUrl`; keep Docusaurus path aliases without it.
   "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
-    "baseUrl": ".",
-    "ignoreDeprecations": "6.0"
+    "baseUrl": null,
+    "paths": {
+      "@site/*": ["./*"]
+    }
   }
 }
